@@ -1,6 +1,6 @@
 # Mediaforge Studio (Windows x64)
 
-All-in-one, offline-first desktop media suite for **SWF batch rendering, video editing, audio extraction, 4K/8K AI image upscaling, and watermark removal**.
+All-in-one, offline-first desktop media suite for **SWF batch rendering, video editing, audio extraction, 4K/8K AI image upscaling, watermark removal, and watch-folder automation**.
 
 > **[Download Latest Release (v1.0.0)](https://github.com/danish0753/mediaforge-studio-releases/releases/latest)**  
 > Closed Beta · Windows 10/11 (64-bit) · Local / Offline Processing
@@ -10,11 +10,11 @@ All-in-one, offline-first desktop media suite for **SWF batch rendering, video e
 ## Included Tools & Features
 
 ### 1. SWF Converter (Swivel Batch Rendering Engine)
-- **Batch Queue Rendering:** Queue multiple `.swf` files with pause/resume/stop, ETA tracking, retry failed, undo remove, drag-to-reorder, and live card or resizable compact table views.
+- **Batch Queue Rendering:** Queue multiple `.swf` files with pause/resume/stop, live ETA tracking, retry failed, undo remove, drag-to-reorder, and live card or resizable compact table views.
 - **Native & Manual Resolution:** Render at the SWF's exact native dimensions (including portrait `1080×1920` and square) or switch to **Manual `W × H`** with swap (`⇄`) and quick-fill (`720p` / `1080p` / `2K`) controls.
 - **Frame Rate & Formats:** `Original`, `24`, `30`, or `60 FPS` export to **MP4 (H.264/AAC)**, **Apple ProRes 4444 (.MOV with Alpha)**, **WebM Alpha (VP9)**, **Animated GIF (2-pass HD palette)**, and **Animated WebP**.
 - **Per-File Customization:** Override format, resolution, FPS, trim range, **external audio dubbing**, and **Chroma Key / transparent background** per item.
-- **Auto-Merge & Watch Folder:** Automatically merge rendered outputs into one video (or run standalone **Merge Renders**) and auto-enqueue new SWFs from a watched folder.
+- **Auto-Merge & Merge Renders:** Automatically combine completed batch renders into one video (custom output name) or run standalone **Merge Renders**.
 - **GPU Acceleration & Audio FX:** Auto-detects `NVIDIA NVENC`, `AMD AMF`, `Intel QuickSync`, or CPU (`libx264`), plus loudness normalization and voice/noise/bass filters.
 - **Smart Conflict Handling:** Choose `Keep Done`, `Overwrite`, or `Skip Existing` when outputs already exist.
 
@@ -44,12 +44,38 @@ All-in-one, offline-first desktop media suite for **SWF batch rendering, video e
 - **Direct Upscaler Handoff:** Send cleaned images straight to the **Image Upscaler** queue in one click.
 - **Videos Tab:** Dedicated batch video watermark removal with interactive box selection and **Gemini / Veo auto-detect** cleaning.
 
-### 6. Productivity, Integration & Appearance
-- **Floating Mini Drop Widget:** Always-available edge-docking drop drawer for quick SWF → Video or Audio conversion without opening the main window.
-- **Windows Explorer Integration:** Cascading right-click context menu (`Add to Batch Queue`, `Add to Audio Extractor`, `Add to Image Upscaler`) across **31 extensions**, plus `Send To` shortcuts.
-- **Themes & Performance:** Dark / Light spatial themes, 6 accent colors, **Lite Motion** mode for low-spec PCs, collapsible right inspector, and first-launch **Welcome Tutorial**.
+---
+
+## Watch Folder Automation
+Drop `.swf` files into a chosen folder and let Mediaforge Studio pick them up automatically:
+- **Live Monitoring + Fallback Scan:** Uses real-time file watching plus a periodic 15-second fallback scan so no file is missed.
+- **Safe File-Unlock Check:** Waits until Windows finishes writing/copying a file before queuing it.
+- **Auto-Start Rendering:** Optionally start converting newly detected `.swf` files automatically.
+- **Overwrite Modified SWFs:** Detects file size/timestamp changes and re-queues updated SWFs automatically.
+- **Status & Quick Actions:** Live monitoring indicator, quick **Open Folder**, and **Clear Recent History** controls.
+
+---
+
+## Complete Settings Center (9 Panels)
+
+| Group | Panel | Controls Included |
+|---|---|---|
+| **General** | **Appearance** | Dark / Light spatial themes, **5 accent colors** (`Indigo`, `Cyan`, `Amber`, `Emerald`, `Rose`), and **Lite Motion** mode for low-spec PCs |
+| **General** | **Mini Widget** | Floating drop capsule toggle, edge auto-hide & dock side (`Auto`, `Left`, `Right`), default drop action (`SWF → Video` / `Audio Only`), audio format & conflict policy defaults, after-start behavior (`Compact Progress` / `Dock to Edge`), and reset widget position |
+| **General** | **System & Tray** | **Launch at Login** (installed builds), launch mode (`Tray + Widget`, `Tray Only`, `Full Window`), **Close to Tray**, full quit action, and **Settings Backup Export / Import** (with missing-path auto-reset) |
+| **General** | **Automation** | **Watch Folder** (auto-start, overwrite modified SWFs, live status), **When Done** (`Open Output Folder`, `Auto-Merge Batch`, **Auto-Shutdown PC**), and **5 Completion Sounds** (`Chime`, `Bell`, `Arcade`, `Gentle`, `Mute`) with **Test** preview |
+| **SWF Converter** | **Output** | Default output folder and **File Naming Templates** (`{filename}`, `{filename}_{resolution}_{fps}`, `[Rendered]_{filename}`, `{filename}_{resolution}`, `{filename}_{date}`) |
+| **SWF Converter** | **Render Engine** | GPU encoder (`Auto`, `NVIDIA NVENC`, `AMD AMF`, `Intel QuickSync`, `CPU`), **Chroma Key** background removal color presets, **Show / Hide Swivel Render Window**, and render timeout control |
+| **SWF Converter** | **Watermark** | Logo image picker, 9-point placement grid, scale `%`, opacity `%`, and **Scope** selector (`Both`, `SWF Only`, `Video Only`) |
+| **Application** | **Downloads** | On-demand AI model downloads (`LaMa FP32`), engine update checks, Electron cache cleanup, and **SHA-256 verified in-app app updates** |
+| **Application** | **About** | App/runtime versions, engine readiness status, keyboard shortcuts reference, third-party licenses, data folder shortcut, and **Welcome Tutorial** launcher |
+
+---
+
+## Desktop Integration & Shortcuts
+- **Windows Explorer Right-Click Menus:** Cascading context menu (`Add to Batch Queue`, `Add to Audio Extractor`, `Add to Image Upscaler`) across **31 file extensions**, plus `Send To` shortcuts.
 - **Keyboard Shortcuts:** `Ctrl+O` (browse), `Ctrl+A` (select all), `Ctrl+Enter` (start batch), `Ctrl+S` (save & update original), `Delete` (remove selected), `Esc` (close dialog).
-- **Built-In Downloads & Auto-Updater:** On-demand AI model downloads (`LaMa FP32`), cache cleanup, SHA-256 verified in-app updates, and cryptographic integrity verification.
+- **Security & Integrity:** Built-in cryptographic integrity verification (`integrityGuard`) seals core backend and UI files on every build.
 
 ---
 
