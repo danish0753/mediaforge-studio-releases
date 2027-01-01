@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none">
+  <title>Mediaforge Studio Banner</title>
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="50%" stop-color="#0D1222"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+
+    <radialGradient id="orbIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.30"/>
+      <stop offset="65%" stop-color="#0EA5E9" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="outerRim" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#0EA5E9" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <linearGradient id="forgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;0%;100%" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="scanSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Icon Gradients -->
+    <linearGradient id="iBgBase" x1="48" y1="20" x2="464" y2="492" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171C30"/>
+      <stop offset="52%" stop-color="#0C101B"/>
+      <stop offset="100%" stop-color="#070910"/>
+    </linearGradient>
+    <radialGradient id="iGlowIndigo" cx="26%" cy="22%" r="64%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.38"/>
+      <stop offset="52%" stop-color="#6366F1" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iGlowCyan" cx="76%" cy="76%" r="58%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iGlowSpark" cx="73%" cy="25%" r="28%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iRimStroke" x1="24" y1="16" x2="488" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="38%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="72%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="iWaveLeft" x1="106" y1="208" x2="132" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="iWaveMain" x1="146" y1="148" x2="174" y2="376" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="iUpperFacet" x1="188" y1="126" x2="328" y2="306" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="48%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="iUpperHighlight" x1="196" y1="130" x2="304" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="iLowerFacet" x1="188" y1="396" x2="398" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="48%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="iLowerHighlight" x1="250" y1="340" x2="392" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#E0F2FE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="iSparkGrad" x1="336" y1="90" x2="408" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="56%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="studioPillGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="linePulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="iPrismShadow" x="-18%" y="-18%" width="136%" height="142%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.65"/>
+    </filter>
+    <filter id="iSparkGlow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="iconAura" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+
+    <pattern id="subtleGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="bannerClip">
+      <rect x="2" y="2" width="1196" height="336" rx="26"/>
+    </clipPath>
+    <clipPath id="iSquircleClip">
+      <rect x="16" y="16" width="480" height="480" rx="112"/>
+    </clipPath>
+    <clipPath id="iPlayOuterClip">
+      <path d="M 192 152 C 192 128, 218 114, 238 127 L 392 239 C 409 251, 409 275, 392 287 L 238 399 C 218 412, 192 398, 192 374 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Banner Background -->
+  <g clip-path="url(#bannerClip)">
+    <rect x="0" y="0" width="1200" height="340" fill="url(#canvasBg)"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#subtleGrid)"/>
+
+    <!-- Drifting Ambient Orbs -->
+    <circle cx="210" cy="150" r="260" fill="url(#orbIndigo)">
+      <animate attributeName="cx" values="210;255;210" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="150;120;150" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="210" r="290" fill="url(#orbCyan)">
+      <animate attributeName="cx" values="980;920;980" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="210;245;210" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="40" r="210" fill="url(#orbPurple)">
+      <animate attributeName="cx" values="620;560;620" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle Light Shimmer Sweep -->
+    <rect x="-320" y="0" width="320" height="340" fill="url(#scanSweep)">
+      <animate attributeName="x" values="-360;1320" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Bottom Animated Signal Line -->
+    <rect x="-260" y="335" width="340" height="3" rx="1.5" fill="url(#linePulse)">
+      <animate attributeName="x" values="-340;1260" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtle Ambient Particles -->
+    <circle cx="880" cy="74" r="2.2" fill="#67E8F9" opacity="0.5">
+      <animate attributeName="opacity" values="0.15;0.85;0.15" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="78;62;78" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1068" cy="112" r="2" fill="#A78BFA" opacity="0.45">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="4.4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="116;100;116" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1116" cy="242" r="2.5" fill="#38BDF8" opacity="0.4">
+      <animate attributeName="opacity" values="0.1;0.75;0.1" dur="3.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="330" cy="74" r="1.8" fill="#818CF8" opacity="0.5">
+      <animate attributeName="opacity" values="0.1;0.85;0.1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Soft Aura Behind App Icon -->
+    <rect x="86" y="76" width="188" height="188" rx="46" fill="#6366F1" opacity="0.28" filter="url(#iconAura)">
+      <animate attributeName="opacity" values="0.22;0.38;0.22" dur="4.6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Official Mediaforge Studio App Icon (Animated) -->
+    <g transform="translate(76, 66) scale(0.40625)">
+      <g clip-path="url(#iSquircleClip)">
+        <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#iBgBase)"/>
+        <rect x="16" y="16" width="480" height="480" fill="url(#iGlowIndigo)"/>
+        <rect x="16" y="16" width="480" height="480" fill="url(#iGlowCyan)"/>
+        <rect x="16" y="16" width="480" height="480" fill="url(#iGlowSpark)"/>
+        <path d="M 16 128 C 16 66, 66 16, 128 16 H 384 C 446 16, 496 66, 496 128 V 144 C 388 98, 146 92, 16 164 Z" fill="#FFFFFF" opacity="0.04"/>
+      </g>
+      <rect x="17" y="17" width="478" height="478" rx="111" stroke="url(#iRimStroke)" stroke-width="3"/>
+
+      <g filter="url(#iPrismShadow)">
+        <!-- Live Pulsing Audio Waveform Bars -->
+        <rect x="108" y="216" width="24" height="94" rx="12" fill="url(#iWaveLeft)">
+          <animate attributeName="y" values="216;196;224;206;216" dur="2.6s" repeatCount="indefinite"/>
+          <animate attributeName="height" values="94;134;78;114;94" dur="2.6s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="148" y="156" width="26" height="214" rx="13" fill="url(#iWaveMain)">
+          <animate attributeName="y" values="156;176;144;166;156" dur="2.2s" repeatCount="indefinite"/>
+          <animate attributeName="height" values="214;174;238;194;214" dur="2.2s" repeatCount="indefinite"/>
+        </rect>
+
+        <!-- Sliced Rising Play Prism -->
+        <g clip-path="url(#iPlayOuterClip)">
+          <path d="M 180 112 L 356 206 C 314 238, 266 286, 180 308 Z" fill="url(#iUpperFacet)"/>
+          <path d="M 192 128 L 336 204 C 298 194, 244 176, 192 162 Z" fill="url(#iUpperHighlight)"/>
+          <path d="M 180 332 C 272 308, 326 254, 368 216 L 424 252 L 424 282 L 180 420 Z" fill="url(#iLowerFacet)"/>
+          <path d="M 276 312 C 314 286, 344 258, 368 232 L 408 263 C 374 288, 324 316, 276 312 Z" fill="url(#iLowerHighlight)"/>
+        </g>
+      </g>
+
+      <!-- Shimmering Dissolving Pixels -->
+      <rect x="304" y="144" width="10" height="10" rx="2.6" fill="#818CF8" opacity="0.45">
+        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="144;136;144" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="319" y="126" width="8" height="8" rx="2.2" fill="#60A5FA" opacity="0.65">
+        <animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.1s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="126;118;126" dur="3.1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="320" y="154" width="6.5" height="6.5" rx="1.8" fill="#38BDF8" opacity="0.42">
+        <animate attributeName="opacity" values="0.15;0.75;0.15" dur="2.4s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Breathing 4-Point AI Spark -->
+      <g transform="translate(368, 130)">
+        <animateTransform attributeName="transform" type="scale" additive="sum" values="1;1.14;1" dur="2.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+        <path filter="url(#iSparkGlow)" transform="translate(-368, -130)" d="M 368 92 C 371 118, 380 127, 406 130 C 380 133, 371 142, 368 168 C 365 142, 356 133, 330 130 C 356 127, 365 118, 368 92 Z" fill="url(#iSparkGrad)"/>
+      </g>
+      <path d="M 412 158 C 413.2 167.5, 416.5 170.8, 426 172 C 416.5 173.2, 413.2 176.5, 412 186 C 410.8 176.5, 407.5 173.2, 398 172 C 407.5 170.8, 410.8 167.5, 412 158 Z" fill="#67E8F9">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.1s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Brand Title & Wordmark -->
+    <g transform="translate(326, 0)">
+      <!-- Eyebrow Label -->
+      <rect x="0" y="76" width="218" height="26" rx="13" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+      <circle cx="15" cy="89" r="4" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="27" y="93.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#94A3B8">WINDOWS X64 · v1.0.0</text>
+
+      <!-- Main Wordmark -->
+      <text x="0" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="72" font-weight="900" letter-spacing="-2.2" fill="#F8FAFC">Media<tspan fill="url(#forgeGrad)">forge</tspan></text>
+
+      <!-- STUDIO Badge -->
+      <rect x="412" y="124" width="122" height="36" rx="10" fill="url(#studioPillGrad)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="473" y="148" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15" font-weight="800" letter-spacing="3.2" fill="#E0F2FE">STUDIO</text>
+
+      <!-- Tagline -->
+      <text x="2" y="210" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="20" font-weight="500" letter-spacing="0.2" fill="#CBD5E1">
+        SWF Batch · Video Editor · Audio · 4K/8K AI Upscaler · Watermark Eraser
+      </text>
+
+      <!-- Bottom Feature Pills -->
+      <g transform="translate(0, 236)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="12.5" font-weight="700">
+        <rect x="0" y="0" width="142" height="32" rx="9" fill="#111827" stroke="#10B981" stroke-opacity="0.45"/>
+        <circle cx="16" cy="16" r="3.5" fill="#10B981"/>
+        <text x="28" y="20.5" fill="#D1FAE5">Offline-First AI</text>
+
+        <rect x="154" y="0" width="160" height="32" rx="9" fill="#111827" stroke="#6366F1" stroke-opacity="0.5"/>
+        <text x="234" y="20.5" text-anchor="middle" fill="#E0E7FF">GPU Accelerated</text>
+
+        <rect x="326" y="0" width="176" height="32" rx="9" fill="#111827" stroke="#0EA5E9" stroke-opacity="0.5"/>
+        <text x="414" y="20.5" text-anchor="middle" fill="#BAE6FD">Watch Folder Auto</text>
+
+        <rect x="514" y="0" width="178" height="32" rx="9" fill="#111827" stroke="#A855F7" stroke-opacity="0.48"/>
+        <text x="603" y="20.5" text-anchor="middle" fill="#F3E8FF">SHA-256 Auto-Update</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Glass Border -->
+  <rect x="2" y="2" width="1196" height="336" rx="26" stroke="url(#outerRim)" stroke-width="2"/>
+</svg>
