@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" fill="none">
+  <title>Mediaforge Studio Workflow Pipeline</title>
+  <defs>
+    <linearGradient id="barBg" x1="0" y1="0" x2="1200" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F1D"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0A0F1D"/>
+    </linearGradient>
+    <linearGradient id="railGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="pulseDot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="94" rx="18" fill="url(#barBg)" stroke="#334155" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <!-- Rail & Traveling Pulse -->
+  <line x1="120" y1="48" x2="1080" y2="48" stroke="url(#railGrad)" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="100" y="46" width="120" height="4" rx="2" fill="url(#pulseDot)">
+    <animate attributeName="x" values="100;980;100" dur="5.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+  </rect>
+
+  <!-- 5 Nodes -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif">
+    <g transform="translate(120, 48)">
+      <rect x="-86" y="-26" width="172" height="52" rx="13" fill="#111827" stroke="#6366F1" stroke-opacity="0.65" stroke-width="1.4"/>
+      <text x="0" y="-4" text-anchor="middle" font-size="13" font-weight="800" fill="#E0E7FF">SWF Batch</text>
+      <text x="0" y="14" text-anchor="middle" font-size="10.5" font-weight="600" fill="#94A3B8">Native &amp; Manual W×H</text>
+    </g>
+
+    <g transform="translate(360, 48)">
+      <rect x="-86" y="-26" width="172" height="52" rx="13" fill="#111827" stroke="#3B82F6" stroke-opacity="0.65" stroke-width="1.4"/>
+      <text x="0" y="-4" text-anchor="middle" font-size="13" font-weight="800" fill="#DBEAFE">Video Studio</text>
+      <text x="0" y="14" text-anchor="middle" font-size="10.5" font-weight="600" fill="#94A3B8">18 Formats · 60 FPS</text>
+    </g>
+
+    <g transform="translate(600, 48)">
+      <rect x="-86" y="-26" width="172" height="52" rx="13" fill="#111827" stroke="#0EA5E9" stroke-opacity="0.65" stroke-width="1.4"/>
+      <text x="0" y="-4" text-anchor="middle" font-size="13" font-weight="800" fill="#E0F2FE">Audio Master</text>
+      <text x="0" y="14" text-anchor="middle" font-size="10.5" font-weight="600" fill="#94A3B8">5 Formats · -16 LUFS</text>
+    </g>
+
+    <g transform="translate(840, 48)">
+      <rect x="-86" y="-26" width="172" height="52" rx="13" fill="#111827" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.4"/>
+      <text x="0" y="-4" text-anchor="middle" font-size="13" font-weight="800" fill="#F3E8FF">AI Upscaler</text>
+      <text x="0" y="14" text-anchor="middle" font-size="10.5" font-weight="600" fill="#94A3B8">Real-ESRGAN 4K / 8K</text>
+    </g>
+
+    <g transform="translate(1080, 48)">
+      <rect x="-86" y="-26" width="172" height="52" rx="13" fill="#111827" stroke="#10B981" stroke-opacity="0.65" stroke-width="1.4"/>
+      <text x="0" y="-4" text-anchor="middle" font-size="13" font-weight="800" fill="#D1FAE5">Eraser &amp; Auto</text>
+      <text x="0" y="14" text-anchor="middle" font-size="10.5" font-weight="600" fill="#94A3B8">LaMa · Watch Folder</text>
+    </g>
+  </g>
+</svg>
