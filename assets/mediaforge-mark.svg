@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" fill="none">
+  <title>Mediaforge Studio Mark (Transparent)</title>
+  <desc>Standalone transparent vector emblem for Mediaforge Studio headers, splash screens, websites, and dark or light UI surfaces.</desc>
+  <defs>
+    <linearGradient id="mWaveLeft" x1="108" y1="216" x2="132" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+
+    <linearGradient id="mWaveMain" x1="148" y1="156" x2="174" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+
+    <linearGradient id="mUpperFacet" x1="188" y1="126" x2="328" y2="306" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+
+    <linearGradient id="mUpperHighlight" x1="196" y1="130" x2="304" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="mLowerFacet" x1="188" y1="396" x2="398" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="52%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <linearGradient id="mSparkGrad" x1="330" y1="92" x2="406" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <clipPath id="mPlayOuterClip">
+      <path d="M 192 152
+               C 192 128, 218 114, 238 127
+               L 392 239
+               C 409 251, 409 275, 392 287
+               L 238 399
+               C 218 412, 192 398, 192 374
+               Z"/>
+    </clipPath>
+  </defs>
+
+  <g transform="translate(-52, -46)">
+    <!-- Audio Waveform Spine -->
+    <rect x="108" y="216" width="24" height="94" rx="12" fill="url(#mWaveLeft)"/>
+    <rect x="148" y="156" width="26" height="214" rx="13" fill="url(#mWaveMain)"/>
+
+    <!-- Precision-Sliced Play Prism -->
+    <g clip-path="url(#mPlayOuterClip)">
+      <path d="M 180 112
+               L 356 206
+               C 314 238, 266 286, 180 308
+               Z" fill="url(#mUpperFacet)"/>
+      <path d="M 192 128
+               L 336 204
+               C 298 194, 244 176, 192 162
+               Z" fill="url(#mUpperHighlight)"/>
+
+      <path d="M 180 332
+               C 272 308, 326 254, 368 216
+               L 424 252
+               L 424 282
+               L 180 420
+               Z" fill="url(#mLowerFacet)"/>
+    </g>
+
+    <!-- Dissolving Pixels + AI Spark -->
+    <rect x="304" y="144" width="10" height="10" rx="2.6" fill="#818CF8" opacity="0.52"/>
+    <rect x="319" y="126" width="8" height="8" rx="2.2" fill="#0EA5E9" opacity="0.72"/>
+    <rect x="320" y="154" width="6.5" height="6.5" rx="1.8" fill="#38BDF8" opacity="0.48"/>
+
+    <path d="M 368 92
+             C 371 118, 380 127, 406 130
+             C 380 133, 371 142, 368 168
+             C 365 142, 356 133, 330 130
+             C 356 127, 365 118, 368 92 Z" fill="url(#mSparkGrad)"/>
+
+    <path d="M 412 158
+             C 413.2 167.5, 416.5 170.8, 426 172
+             C 416.5 173.2, 413.2 176.5, 412 186
+             C 410.8 176.5, 407.5 173.2, 398 172
+             C 407.5 170.8, 410.8 167.5, 412 158 Z" fill="#0EA5E9"/>
+  </g>
+</svg>
